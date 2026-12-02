@@ -25,6 +25,9 @@
 # SOFTWARE.
 
 
+#This code was edited by Ethan Hunter on 12/02/2026
+
+
 VERSION=1.3.0
 
 M=32768  # Bash RANDOM maximum + 1
